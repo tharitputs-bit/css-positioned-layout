@@ -1,1 +1,104 @@
-/* Start coding here */
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    font-family: "Sarabun", sans-serif;
+  }
+  
+  .header {
+    background-color: #757575;
+    padding: 18px 30px;
+  }
+  
+  .header-title {
+    margin: 0;
+    color: #ffffff;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 32px;
+    font-weight: 400;
+  }
+  
+  .chatroom {
+    background-color: #ffffff;
+    min-height: calc(100vh - 68px);
+  }
+  
+  .sent-messages {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+    padding: 30px 40px 0 24px;
+  }
+  
+  .received-messages {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 210px 24px 24px 40px;
+  }
+  
+  .chat-bubble {
+    position: relative;
+    display: inline-block;
+    padding: 10px 16px;
+    font-size: 18px;
+    line-height: 1.4;
+  }
+  
+  .chat-bubble-green {
+    background-color: #4ad84b;
+    color: #000000;
+    border-radius: 20px;
+  }
+  
+  .chat-bubble-tail::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -9px;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 0 9px 11px 0;
+    border-color: transparent #4ad84b transparent transparent;
+  }
+  
+  .chat-bubble-light-gray {
+    background-color: #e5e5e5;
+    color: #000000;
+    border-radius: 20px;
+  }
+  
+  .close-btn {
+    position: absolute;
+    top: -11px;
+    right: -11px;
+    width: 22px;
+    height: 22px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: #a6a6a6;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .chat-bubble-gray {
+    background-color: #808080;
+    border-radius: 999px;
+    min-width: 100px;
+    padding: 12px 28px;
+    text-align: center;
+    font-size: 30px;
+    line-height: 1;
+  }
