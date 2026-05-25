@@ -1,1 +1,96 @@
 /* Start coding here */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Sarabun", sans-serif;
+}
+
+.header {
+  background-color: #858585;
+  padding: 14px 24px;
+}
+
+.header h1 {
+  margin: 0;
+  color: #ffffff;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+.chatroom {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px 32px;
+  background-color: #ffffff;
+  min-height: calc(100vh - 56px);
+}
+
+.message {
+  position: relative;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 16px;
+  color: #000000;
+  line-height: 1.4;
+}
+
+.message-right {
+  align-self: flex-end;
+}
+
+.message-left {
+  align-self: flex-start;
+}
+
+.message-green {
+  background-color: #00cc00;
+}
+
+.message-light-gray {
+  background-color: #e6e6e6;
+}
+
+.message-gray {
+  background-color: #8f8f8f;
+  font-size: 20px;
+}
+
+.message-tail::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: -8px;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 0 10px 10px 0;
+  border-color: transparent #00cc00 transparent transparent;
+}
+
+.close-btn {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background-color: #bfbfbf;
+  color: #ffffff;
+  font-size: 10px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.close-btn i {
+  font-size: 10px;
+}

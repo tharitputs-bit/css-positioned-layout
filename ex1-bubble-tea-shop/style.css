@@ -1,5 +1,57 @@
 body {
-  font-family: "Kanit";
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000000;
+  font-family: "Kanit", sans-serif;
 }
 
-/* Start coding here */
+.hero {
+  position: relative;
+  max-width: 30%;
+  border: 2px solid #ffffff;
+  overflow: hidden;
+}
+
+.hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.gradient-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 45%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.title {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  z-index: 2;
+  color: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.location-tag {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 2;
+  padding: 6px 14px;
+  color: #ffffff;
+  font-size: 16px;
+  background-color: rgba(60, 60, 60, 0.8);
+  border-radius: 4px;
+}
